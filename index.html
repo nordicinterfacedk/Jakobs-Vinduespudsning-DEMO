@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jakobs Vinduespudsning — Vinduespudsning i Odense</title>
+<meta name="description" content="Professionel vinduespudsning til private og erhverv i Odense. 100% anbefaler os (16 anmeldelser). Ring 25 37 14 37 eller book online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Jakobs Vinduespudsning",
+  "image": "",
+  "telephone": "+45 25 37 14 37",
+  "email": "jakobsvinduespudsning@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Vårlyngen 16",
+    "addressLocality": "Odense",
+    "addressCountry": "DK"
+  },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"16:00"}
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "16"
+  }
+}
+</script>
+<style>
+  :root{
+    --bg:#F5F9FA;
+    --panel:#FFFFFF;
+    --ink:#0E2A3B;
+    --ink-soft:#4C6675;
+    --blue:#1F8FBF;
+    --blue-deep:#0B3E56;
+    --blue-deeper:#082C3D;
+    --gold:#E3A94A;
+    --fog:#AEB9BC;
+    --line:rgba(14,42,59,0.12);
+    --line-on-dark:rgba(255,255,255,0.16);
+    --radius:14px;
+    --wipe:52%;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;margin:0;color:var(--ink);}
+  em{font-style:italic;color:var(--blue-deep);}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--blue);
+  }
+  .eyebrow.on-dark{color:#8FD3EE;}
+
+  :focus-visible{outline:2.5px solid var(--gold);outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:40;
+    background:rgba(245,249,250,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 0;
+  }
+  .logo{
+    font-family:'Fraunces',serif;font-size:19px;font-weight:600;
+    display:flex;align-items:center;gap:9px;letter-spacing:-.01em;
+  }
+  .logo .mark{
+    width:26px;height:26px;border-radius:7px;
+    background:linear-gradient(135deg,var(--blue) 0%,var(--blue-deep) 100%);
+    position:relative;flex:none;
+  }
+  .logo .mark::after{
+    content:"";position:absolute;inset:5px 5px 5px 9px;
+    border-left:2px solid rgba(255,255,255,.85);
+    border-bottom:2px solid rgba(255,255,255,.5);
+  }
+  nav.links{display:flex;gap:32px;font-size:14.5px;font-weight:500;}
+  nav.links a{text-decoration:none;color:var(--ink-soft);transition:color .2s;}
+  nav.links a:hover{color:var(--blue-deep);}
+  .nav-actions{display:flex;align-items:center;gap:18px;}
+  .phone-link{
+    font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;
+    text-decoration:none;color:var(--ink);white-space:nowrap;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 22px;border-radius:999px;
+    font-size:14.5px;font-weight:600;text-decoration:none;
+    border:1px solid transparent;cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    font-family:'Inter',sans-serif;
+  }
+  .btn-primary{background:var(--blue-deep);color:#fff;}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px -8px rgba(11,62,86,.55);}
+  .btn-gold{background:var(--gold);color:var(--blue-deeper);}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px -8px rgba(227,169,74,.6);}
+  .btn-ghost{background:transparent;border-color:var(--line-on-dark);color:#fff;}
+  .btn-ghost:hover{background:rgba(255,255,255,.08);}
+  .menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  .menu-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;transition:.25s;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:linear-gradient(180deg,var(--blue-deeper) 0%, var(--blue-deep) 100%);
+    color:#fff;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;
+    padding:76px 0 84px;
+  }
+  .hero h1{
+    color:#fff;font-size:clamp(34px,4.6vw,54px);line-height:1.08;letter-spacing:-.01em;margin:16px 0 22px;
+  }
+  .hero p.lead{
+    font-size:17.5px;color:#C9DCE6;max-width:46ch;margin:0 0 30px;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px;}
+  .hero-trust{
+    display:flex;align-items:center;gap:12px;font-size:14px;color:#BFD6E1;
+  }
+  .stars{color:var(--gold);letter-spacing:2px;font-size:15px;}
+
+  /* wipe panel */
+  .glass-panel{
+    position:relative;
+    aspect-ratio:1/1;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 30px 70px -20px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08);
+    touch-action:pan-y;
+    cursor:pointer;
+  }
+  .glass-layer{position:absolute;inset:0;}
+  .layer-fog{
+    background:
+      repeating-linear-gradient(115deg, rgba(255,255,255,.05) 0 2px, transparent 2px 26px),
+      linear-gradient(160deg,#9FB0B6 0%, #6E848D 55%, #4A5F68 100%);
+    filter:blur(2.5px) saturate(.7);
+  }
+  .layer-fog::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 30% 25%, rgba(255,255,255,.35), transparent 45%);
+    mix-blend-mode:screen;opacity:.5;
+  }
+  .layer-clear{
+    background:linear-gradient(160deg,#BFE7F5 0%, #4FB4DD 45%, #14709E 100%);
+    clip-path:polygon(0 0, var(--wipe) 0, calc(var(--wipe) - 90px) 100%, 0 100%);
+  }
+  .layer-clear .sun{
+    position:absolute;top:14%;right:18%;width:70px;height:70px;border-radius:50%;
+    background:radial-gradient(circle, #FFF7DF 0%, var(--gold) 62%, transparent 72%);
+    box-shadow:0 0 55px 12px rgba(227,169,74,.55);
+  }
+  .layer-clear .skyline{
+    position:absolute;left:0;right:0;bottom:0;height:34%;
+    background:linear-gradient(0deg, rgba(8,44,61,.55), transparent);
+  }
+  .wipe-line{
+    position:absolute;top:0;bottom:0;left:var(--wipe);
+    width:3px;transform:translateX(-90px) rotate(6deg);
+    transform-origin:top left;
+    background:linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.15));
+    box-shadow:0 0 18px rgba(255,255,255,.6);
+    pointer-events:none;
+  }
+  .squeegee{
+    position:absolute;left:var(--wipe);top:8%;
+    width:20px;height:110px;
+    transform:translate(-46px, 0) rotate(6deg);
+    pointer-events:none;
+  }
+  .squeegee .handle{width:6px;height:70px;background:#233A44;margin:0 auto;border-radius:3px;}
+  .squeegee .blade{width:20px;height:34px;background:linear-gradient(90deg,#0C2530,#1C3A46);border-radius:4px;margin-top:6px;box-shadow:0 6px 14px rgba(0,0,0,.35);}
+  .panel-caption{
+    position:absolute;left:16px;bottom:14px;z-index:3;
+    font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.08em;
+    color:rgba(255,255,255,.85);text-transform:uppercase;
+    background:rgba(8,44,61,.45);backdrop-filter:blur(4px);
+    padding:6px 10px;border-radius:999px;
+  }
+
+  /* ---------- Sections generic ---------- */
+  section{padding:88px 0;}
+  .section-head{max-width:640px;margin-bottom:52px;}
+  .section-head h2{font-size:clamp(26px,3.2vw,36px);margin-top:12px;letter-spacing:-.01em;}
+  .section-head p{color:var(--ink-soft);font-size:16px;margin-top:14px;}
+
+  /* services */
+  .services{background:var(--panel);}
+  .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .service-card{
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 26px;background:var(--bg);
+    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .service-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px -22px rgba(14,42,59,.25);border-color:transparent;}
+  .service-card .icon{
+    width:44px;height:44px;border-radius:11px;margin-bottom:18px;
+    background:linear-gradient(135deg,var(--blue),var(--blue-deep));
+    position:relative;
+  }
+  .service-card h3{font-size:19px;margin-bottom:10px;}
+  .service-card p{color:var(--ink-soft);font-size:14.8px;margin:0;}
+
+  /* process */
+  .process{background:var(--blue-deeper);color:#fff;}
+  .process .section-head p{color:#AFC8D4;}
+  .process .eyebrow{color:#8FD3EE;}
+  .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;}
+  .process-grid::before{
+    content:"";position:absolute;top:26px;left:8%;right:8%;height:1px;
+    background:var(--line-on-dark);
+  }
+  .step{position:relative;padding-right:20px;}
+  .step .num{
+    font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:600;
+    width:52px;height:52px;border-radius:50%;
+    background:var(--blue-deep);border:1px solid rgba(255,255,255,.25);
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:22px;position:relative;z-index:1;
+  }
+  .step h3{color:#fff;font-size:19px;margin-bottom:8px;}
+  .step p{color:#AFC8D4;font-size:14.8px;margin:0;max-width:32ch;}
+
+  /* reviews */
+  .reviews-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:52px;}
+  .rating-badge{
+    display:flex;align-items:center;gap:14px;
+    background:var(--panel);border:1px solid var(--line);border-radius:999px;
+    padding:10px 20px 10px 10px;
+  }
+  .rating-badge .circle{
+    width:48px;height:48px;border-radius:50%;
+    background:conic-gradient(var(--gold) 360deg, var(--line) 0deg);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .rating-badge .circle span{
+    width:38px;height:38px;border-radius:50%;background:var(--panel);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;
+  }
+  .rating-badge strong{display:block;font-size:14.5px;}
+  .rating-badge small{color:var(--ink-soft);font-size:13px;}
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .review-card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;
+  }
+  .review-card .stars{margin-bottom:14px;display:block;}
+  .review-card p{font-size:15px;color:var(--ink);margin:0 0 16px;}
+  .review-card .who{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--ink-soft);}
+
+  /* contact */
+  .contact{background:var(--panel);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+  .info-list{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-direction:column;gap:18px;}
+  .info-list li{display:flex;gap:14px;align-items:flex-start;font-size:15px;}
+  .info-list .ic{
+    width:34px;height:34px;border-radius:9px;flex:none;
+    background:var(--bg);border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--blue-deep);font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;
+  }
+  .hours{margin-top:26px;border-top:1px solid var(--line);padding-top:20px;}
+  .hours table{width:100%;border-collapse:collapse;font-size:14.5px;}
+  .hours td{padding:6px 0;color:var(--ink-soft);}
+  .hours td:last-child{text-align:right;color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:13.5px;}
+  .hours tr.today td{color:var(--blue-deep);font-weight:600;}
+  .map-frame{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    aspect-ratio:4/3.4;
+  }
+  .map-frame iframe{width:100%;height:100%;border:0;filter:saturate(.85) contrast(1.02);}
+  .contact-cta{
+    margin-top:28px;background:var(--bg);border:1px solid var(--line);
+    border-radius:var(--radius);padding:26px;
+  }
+  .contact-cta h3{font-size:19px;margin-bottom:8px;}
+  .contact-cta p{color:var(--ink-soft);font-size:14.5px;margin:0 0 18px;}
+
+  footer{
+    background:var(--blue-deeper);color:#AFC8D4;padding:36px 0;font-size:13.5px;
+  }
+  .footer-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+  footer a{color:#AFC8D4;text-decoration:none;}
+  footer a:hover{color:#fff;}
+
+  @media (max-width:920px){
+    nav.links,.nav-actions .phone-link{display:none;}
+    .menu-toggle{display:block;}
+    .hero-grid{grid-template-columns:1fr;padding:48px 0 56px;gap:40px;}
+    .glass-panel{max-width:420px;margin:0 auto;width:100%;}
+    .service-grid,.process-grid,.review-grid{grid-template-columns:1fr;gap:18px;}
+    .process-grid::before{display:none;}
+    .contact-grid{grid-template-columns:1fr;gap:36px;}
+    section{padding:64px 0;}
+    .reviews-head{align-items:flex-start;}
+  }
+
+  @media (max-width:480px){
+    .wrap{padding:0 18px;}
+    .nav-row{padding:14px 0;}
+    .logo{font-size:15.5px;gap:7px;}
+    .logo .mark{width:22px;height:22px;border-radius:6px;}
+    .nav-actions{gap:10px;}
+    .nav-actions .btn{padding:10px 16px;font-size:13.5px;}
+    .hero{padding-top:0;}
+    .hero-grid{padding:36px 0 44px;gap:32px;}
+    .hero p.lead{font-size:16px;}
+    .hero-ctas .btn{flex:1 1 auto;text-align:center;}
+    .hero-trust{flex-wrap:wrap;font-size:13px;}
+    section{padding:52px 0;}
+    .section-head{margin-bottom:34px;}
+    .service-card,.review-card{padding:22px 20px;}
+    .contact-cta{padding:20px;}
+    .contact-cta .btn{width:100%;}
+    .rating-badge{padding:8px 16px 8px 8px;}
+    .reviews-head{gap:18px;}
+    footer .footer-row{flex-direction:column;align-items:flex-start;text-align:left;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-row">
+    <div class="logo"><span class="mark"></span>Jakobs Vinduespudsning</div>
+    <nav class="links">
+      <a href="#ydelser">Ydelser</a>
+      <a href="#proces">Proces</a>
+      <a href="#anmeldelser">Anmeldelser</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="phone-link" href="tel:+4525371437">25 37 14 37</a>
+      <a class="btn btn-primary" href="#kontakt">Book en tid</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Åbn menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow on-dark">Vinduespudsning i Odense</span>
+      <h1>Fra plettet<br>til <em style="color:#8FD3EE;">krystalklart</em>.</h1>
+      <p class="lead">Jakob pudser dine vinduer grundigt og stille og roligt, så lyset kan gøre resten. Fast, pålidelig vinduespudsning til private hjem og erhverv i Odense og omegn.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#kontakt">Book en tid</a>
+        <a class="btn btn-ghost" href="tel:+4525371437">Ring 25 37 14 37</a>
+      </div>
+      <div class="hero-trust">
+        <span class="stars">★★★★★</span>
+        <span>100% anbefaler os — baseret på 16 anmeldelser</span>
+      </div>
+    </div>
+
+    <div class="glass-panel" id="glassPanel">
+      <div class="glass-layer layer-fog"></div>
+      <div class="glass-layer layer-clear">
+        <div class="sun"></div>
+        <div class="skyline"></div>
+      </div>
+      <div class="wipe-line"></div>
+      <div class="squeegee"><div class="handle"></div><div class="blade"></div></div>
+      <span class="panel-caption">Før → efter</span>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="ydelser">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Ydelser</span>
+      <h2>Vinduespudsning tilpasset dit behov</h2>
+      <p>Uanset om det er et enkelt hus eller en butiksfacade, får du samme grundighed og samme faste pris hver gang.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="icon"></div>
+        <h3>Private hjem</h3>
+        <p>Fast eller enkeltstående pudsning af vinduer, karme og evt. sålbænke. Aftales i det tempo, der passer dig — fx hver 4. eller 8. uge.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"></div>
+        <h3>Erhverv & butik</h3>
+        <p>Rene facadevinduer gør et godt førstehåndsindtryk. Faste aftaler uden for åbningstid, så det ikke forstyrrer kunder eller medarbejdere.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon"></div>
+        <h3>Grundig rens</h3>
+        <p>Ekstra grundig pudsning efter byggeri, renovering eller flytning — hvor der er brug for at få det værste snavs væk først.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="proces">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Sådan foregår det</span>
+      <h2 style="color:#fff;">Tre trin til klart udsyn</h2>
+    </div>
+    <div class="process-grid">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Book en tid</h3>
+        <p>Ring, skriv eller send en besked — så finder vi en dag, der passer dig.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Jakob pudser</h3>
+        <p>Grundig pudsning af ruder, karme og sålbænke, indvendigt og/eller udvendigt efter aftale.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Nyd udsigten</h3>
+        <p>Ingen striber, ingen pletter — bare klart lys ind i hjemmet eller butikken.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="anmeldelser">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="eyebrow">Anmeldelser</span>
+        <h2>Det siger kunderne</h2>
+      </div>
+      <div class="rating-badge">
+        <div class="circle"><span>100%</span></div>
+        <div>
+          <strong>100% anbefaler</strong>
+          <small>16 anmeldelser</small>
+        </div>
+      </div>
+    </div>
+    <div class="review-grid">
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>Meget grundig og altid til tiden. Vinduerne har ikke set så rene ud i årevis.</p>
+        <div class="who">Privatkunde, Odense</div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>Fast aftale hver 6. uge — nemt at planlægge, og der bliver altid leveret ordentligt.</p>
+        <div class="who">Erhvervskunde, Odense C</div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>God kommunikation og en flink og imødekommende vinduespudser. Kan varmt anbefales.</p>
+        <div class="who">Privatkunde, Odense</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow">Kontakt</span>
+      <h2 style="margin-top:12px;">Klar til rene vinduer?</h2>
+      <ul class="info-list">
+        <li><span class="ic">@</span><a href="mailto:jakobsvinduespudsning@gmail.com">jakobsvinduespudsning@gmail.com</a></li>
+        <li><span class="ic">☎</span><a href="tel:+4525371437">25 37 14 37</a></li>
+        <li><span class="ic">📍</span><span>Vårlyngen 16, Odense</span></li>
+      </ul>
+
+      <div class="hours">
+        <table>
+          <tr><td>Mandag</td><td>7:00 – 16:00</td></tr>
+          <tr><td>Tirsdag</td><td>7:00 – 16:00</td></tr>
+          <tr><td>Onsdag</td><td>7:00 – 16:00</td></tr>
+          <tr><td>Torsdag</td><td>7:00 – 16:00</td></tr>
+          <tr><td>Fredag</td><td>7:00 – 16:00</td></tr>
+          <tr><td>Lørdag</td><td>Lukket</td></tr>
+          <tr><td>Søndag</td><td>Lukket</td></tr>
+        </table>
+      </div>
+
+      <div class="contact-cta">
+        <h3>Book en tid</h3>
+        <p>Ring eller skriv en mail, så vender Jakob hurtigt tilbage med en pris og en dato.</p>
+        <a class="btn btn-primary" href="mailto:jakobsvinduespudsning@gmail.com">Send en mail</a>
+      </div>
+    </div>
+
+    <div class="map-frame">
+      <iframe
+        src="https://maps.google.com/maps?q=V%C3%A5rlyngen%2016%2C%20Odense%2C%20Denmark&t=&z=14&ie=UTF8&output=embed"
+        loading="lazy"
+        title="Kort over Vårlyngen 16, Odense"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© 2026 Jakobs Vinduespudsning · Vårlyngen 16, Odense</span>
+    <span>Hjemmeside af <a href="https://nordicinterface.dk" target="_blank" rel="noopener">Nordic Interface</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var panel = document.getElementById('glassPanel');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasHover = window.matchMedia('(hover: hover)').matches;
+  var current = 52, target = 52, raf = null;
+
+  function apply(v){
+    current = Math.max(8, Math.min(92, v));
+    panel.style.setProperty('--wipe', current + '%');
+  }
+
+  function loop(){
+    current += (target - current) * 0.12;
+    panel.style.setProperty('--wipe', current + '%');
+    if (Math.abs(target - current) > 0.3){
+      raf = requestAnimationFrame(loop);
+    } else { raf = null; }
+  }
+
+  function setTarget(v){
+    target = Math.max(8, Math.min(92, v));
+    if (!raf) raf = requestAnimationFrame(loop);
+  }
+
+  if (hasHover){
+    panel.addEventListener('mousemove', function(e){
+      var rect = panel.getBoundingClientRect();
+      var pct = ((e.clientX - rect.left) / rect.width) * 100;
+      setTarget(pct);
+    });
+    panel.addEventListener('mouseleave', function(){ setTarget(52); });
+  } else {
+    panel.addEventListener('touchmove', function(e){
+      var rect = panel.getBoundingClientRect();
+      var x = e.touches[0].clientX - rect.left;
+      setTarget((x / rect.width) * 100);
+    }, {passive:true});
+  }
+
+  // gentle intro sweep on load
+  if (!reduceMotion){
+    apply(14);
+    setTimeout(function(){ setTarget(58); }, 250);
+  } else {
+    apply(52);
+  }
+
+  // auto idle sweep for devices without hover, so the effect is discoverable
+  if (!hasHover && !reduceMotion){
+    var dir = 1;
+    setInterval(function(){
+      if (raf) return;
+      dir *= -1;
+      setTarget(dir > 0 ? 66 : 38);
+    }, 3200);
+  }
+
+  // mobile nav
+  var toggle = document.getElementById('menuToggle');
+  var linksBar = document.querySelector('nav.links');
+  toggle.addEventListener('click', function(){
+    var open = linksBar.style.display === 'flex';
+    linksBar.style.display = open ? 'none' : 'flex';
+    linksBar.style.cssText += open ? '' : 'position:absolute;top:64px;left:0;right:0;background:#F5F9FA;flex-direction:column;padding:20px 28px;border-bottom:1px solid rgba(14,42,59,0.12);gap:16px;';
+    toggle.setAttribute('aria-expanded', String(!open));
+  });
+})();
+</script>
+
+</body>
+</html>

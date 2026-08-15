@@ -228,13 +228,25 @@
     transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
   }
   .service-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px -22px rgba(14,42,59,.25);border-color:transparent;}
-  .service-card .icon{
-    width:44px;height:44px;border-radius:11px;margin-bottom:18px;
-    background:linear-gradient(135deg,var(--blue),var(--blue-deep));
-    position:relative;
-  }
   .service-card h3{font-size:19px;margin-bottom:10px;}
   .service-card p{color:var(--ink-soft);font-size:14.8px;margin:0;}
+
+  /* photo treatment — tints every photo toward the brand's ink/blue range */
+  .photo-tint{position:relative;overflow:hidden;background:var(--blue-deep);}
+  .photo-tint img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.25) contrast(1.05) brightness(.92);}
+  .photo-tint::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(160deg, rgba(8,44,61,.55) 0%, rgba(31,143,191,.28) 100%);
+    mix-blend-mode:multiply;
+  }
+  .card-photo{height:152px;border-radius:10px;margin-bottom:18px;}
+
+  /* full-bleed photo band */
+  .photo-band{position:relative;min-height:380px;display:flex;align-items:center;color:#fff;overflow:hidden;padding:0;}
+  .photo-band-media{position:absolute;inset:0;}
+  .photo-band-content{position:relative;z-index:2;max-width:540px;}
+  .photo-band-content h2{color:#fff;margin-top:12px;}
+  .photo-band-content p{color:#D7E7EE;font-size:16px;margin-top:14px;max-width:44ch;}
 
   /* process */
   .process{background:var(--blue-deeper);color:#fff;}
@@ -346,6 +358,8 @@
     section{padding:52px 0;}
     .section-head{margin-bottom:34px;}
     .service-card,.review-card{padding:22px 20px;}
+    .photo-band{min-height:280px;}
+    .card-photo{height:130px;}
     .contact-cta{padding:20px;}
     .contact-cta .btn{width:100%;}
     .rating-badge{padding:8px 16px 8px 8px;}
@@ -413,17 +427,23 @@
     </div>
     <div class="service-grid">
       <div class="service-card">
-        <div class="icon"></div>
+        <div class="card-photo photo-tint">
+          <img src="https://images.unsplash.com/photo-1761689502577-0013be84f1bf?auto=format&fit=crop&w=800&q=80" alt="Vinduespudsning af vinduer i hjemmet" loading="lazy">
+        </div>
         <h3>Private hjem</h3>
         <p>Fast eller enkeltstående pudsning af vinduer, karme og evt. sålbænke. Aftales i det tempo, der passer dig — fx hver 4. eller 8. uge.</p>
       </div>
       <div class="service-card">
-        <div class="icon"></div>
+        <div class="card-photo photo-tint">
+          <img src="https://images.unsplash.com/photo-1763026227930-ec2c91d4e7f2?auto=format&fit=crop&w=800&q=80" alt="Vinduespudsning af butiksfacade" loading="lazy">
+        </div>
         <h3>Erhverv & butik</h3>
         <p>Rene facadevinduer gør et godt førstehåndsindtryk. Faste aftaler uden for åbningstid, så det ikke forstyrrer kunder eller medarbejdere.</p>
       </div>
       <div class="service-card">
-        <div class="icon"></div>
+        <div class="card-photo photo-tint">
+          <img src="https://images.unsplash.com/photo-1773104136612-c9fb27115d23?auto=format&fit=crop&w=800&q=80" alt="Grundig rens af tilsmudsede vinduer" loading="lazy">
+        </div>
         <h3>Grundig rens</h3>
         <p>Ekstra grundig pudsning efter byggeri, renovering eller flytning — hvor der er brug for at få det værste snavs væk først.</p>
       </div>
@@ -454,6 +474,17 @@
         <p>Ingen striber, ingen pletter — bare klart lys ind i hjemmet eller butikken.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="photo-band">
+  <div class="photo-band-media photo-tint">
+    <img src="https://images.unsplash.com/photo-1775654063422-54e0a71578ad?auto=format&fit=crop&w=1600&q=80" alt="Jakob i gang med at pudse vinduer" loading="lazy">
+  </div>
+  <div class="wrap photo-band-content">
+    <span class="eyebrow on-dark">Håndværket</span>
+    <h2>Grundighed man kan se</h2>
+    <p>Hver rude tjekkes i dagslys, før Jakob går videre til den næste — det er sådan striberne bliver væk for godt.</p>
   </div>
 </section>
 
